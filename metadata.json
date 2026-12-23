@@ -1,0 +1,6 @@
+{
+  "name": "SK VIP AI Panel",
+  "description": "AI-powered experimental statistical analysis panel for Wingo 30s and 1m historical data with memberships, user accounts, and admin management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
